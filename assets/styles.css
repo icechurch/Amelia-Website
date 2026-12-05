@@ -1464,3 +1464,81 @@ body.js .reveal.is-visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) {
   .holiday-pop, .holiday-pop__card { transition: none; }
 }
+
+/* "Only for December" gold seal (pet portraits page + home pop-up) */
+.dec-seal {
+  position: absolute;
+  z-index: 4;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--bg-0);
+  background: radial-gradient(circle at 35% 30%, #f1d98a, var(--gold) 55%, #a8841f);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(10, 8, 20, 0.12);
+  transform: rotate(10deg);
+  animation: dec-seal-glow 3.5s ease-in-out infinite;
+}
+.dec-seal::before { /* stitched inner ring */
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1px dashed rgba(10, 8, 20, 0.45);
+}
+.dec-seal__top {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.dec-seal__month {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.dec-seal__star { font-size: 0.7rem; margin-top: 2px; }
+@keyframes dec-seal-glow {
+  0%, 100% { box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(10, 8, 20, 0.12), 0 0 0 rgba(232, 200, 112, 0); }
+  50%      { box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(10, 8, 20, 0.12), 0 0 28px rgba(232, 200, 112, 0.45); }
+}
+@media (prefers-reduced-motion: reduce) { .dec-seal { animation: none; } }
+.pet-hero__stack .dec-seal { top: -22px; left: 48%; }
+.dec-seal--pop { top: 16px; left: 16px; width: 96px; height: 96px; transform: rotate(-10deg); }
+.dec-seal--pop .dec-seal__month { font-size: 1.12rem; }
+@media (max-width: 720px) {
+  .pet-hero__stack .dec-seal { top: -16px; left: 46%; width: 92px; height: 92px; }
+  .pet-hero__stack .dec-seal .dec-seal__month { font-size: 1.08rem; }
+  .dec-seal--pop { top: 12px; left: 12px; width: 84px; height: 84px; }
+  .dec-seal--pop .dec-seal__top { font-size: 0.52rem; }
+  .dec-seal--pop .dec-seal__month { font-size: 0.98rem; }
+}
+
+/* Size / medium strip above the price tags */
+.pet-specs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 36px;
+  margin: -24px auto 24px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--ink-0);
+}
+.pet-specs strong {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-right: 8px;
+}
+.pet-mediums { margin: 48px auto 0; }
