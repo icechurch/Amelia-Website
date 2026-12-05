@@ -65,6 +65,7 @@
       </div>
       <a href="pages/tarot.html">Tarot Deck</a>
       <a href="pages/readings.html">Readings</a>
+      <a href="pages/pet-portraits.html">Pet Portraits</a>
       <a href="pages/shop.html">Shop</a>
       <a href="pages/about.html">About</a>
     </nav>
@@ -283,6 +284,7 @@
           <li><a href="pages/gallery.html">Gallery</a></li>
           <li><a href="pages/tarot.html">The Astro Magician's Tarot</a></li>
           <li><a href="pages/readings.html">Readings</a></li>
+          <li><a href="pages/pet-portraits.html">Pet Portraits</a></li>
           <li><a href="pages/shop.html">Shop</a></li>
           <li><a href="pages/about.html">About</a></li>
         </ul>
@@ -313,6 +315,46 @@
     </div>
   </div>
 </footer>
+
+<!-- ============ HOLIDAY POP-UP: PET PORTRAITS ============
+     Shows once per visitor a few seconds after the home page loads.
+     It stops appearing automatically after the date in data-ends
+     (year-month-day). To turn it off sooner, delete this whole block. -->
+<div class="holiday-pop" id="holiday-pop" data-ends="2026-12-26" role="dialog" aria-modal="true" aria-labelledby="holiday-pop-title" hidden>
+  <div class="holiday-pop__card">
+    <button class="holiday-pop__close" type="button" aria-label="Close">×</button>
+    <div class="holiday-pop__media">
+      <img src="assets/images/pet-portraits/cavalier-sm.jpg" alt="Hand-drawn portrait of a wide-eyed Cavalier King Charles spaniel by Amelia Passer" width="496" height="720" />
+      <svg class="holiday-pop__bow" viewBox="0 0 88 72" aria-hidden="true">
+        <defs>
+          <linearGradient id="bow-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f1d98a"/>
+            <stop offset="0.5" stop-color="#d4af37"/>
+            <stop offset="1" stop-color="#a8841f"/>
+          </linearGradient>
+        </defs>
+        <path d="M44 30 C30 8 6 6 8 22 C10 36 30 36 44 30Z" fill="url(#bow-gold)"/>
+        <path d="M44 30 C58 8 82 6 80 22 C78 36 58 36 44 30Z" fill="url(#bow-gold)"/>
+        <path d="M41 32 L28 68 L36 63 L40 70 L44 36Z" fill="#b8932a"/>
+        <path d="M47 32 L60 68 L52 63 L48 70 L44 36Z" fill="#c9a332"/>
+        <ellipse cx="44" cy="30" rx="7" ry="8" fill="#e8c870" stroke="#a8841f" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="holiday-pop__body">
+      <span class="eyebrow">Holiday Gift Idea</span>
+      <h2 class="holiday-pop__title" id="holiday-pop-title">Their portrait, <em>under the tree.</em></h2>
+      <p>
+        Hand-drawn portraits of the dogs, cats, and animal companions we
+        love. A one-of-a-kind gift for Christmas or Hanukkah.
+      </p>
+      <p class="holiday-pop__price"><strong>$300</strong> one pet &nbsp;·&nbsp; <strong>+$150</strong> each additional</p>
+      <div class="holiday-pop__actions">
+        <a href="pages/pet-portraits.html" class="btn btn--primary">See Pet Portraits <span class="arrow">→</span></a>
+        <button type="button" class="btn btn--ghost" data-pop-dismiss>Maybe Later</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ============ LIGHTBOX ============ -->
 <div class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview">
